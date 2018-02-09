@@ -10,3 +10,7 @@ create an [account][account] first.
 
 [ticket]: https://github.com/libdivecomputer/libdivecomputer/issues/new
 [account]: https://github.com/join
+
+## Protocol documentation ##
+
+ * [[Oceanic]]
