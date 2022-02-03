@@ -15,3 +15,7 @@ create an [account][account] first.
 
  * [[Oceanic]]
  * [[Cochran]]
+
+## Misc ##
+
+ * [[Bluetooth Low Energy (BLE)|BLE]]
