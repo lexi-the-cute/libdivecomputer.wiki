@@ -20,7 +20,7 @@
    - Rx/Tx: `2456e1b9-26e2-8f83-e744-f34f01e9d703`
    - Rx/Tx Credits: `2456e1b9-26e2-8f83-e744-f34f01e9d704`
 
-## Nordic Semiconductor (Cosmiq)
+## Nordic Semiconductor (Deepblu)
 
 <https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/libraries/bluetooth_services/services/nus.html>
 
