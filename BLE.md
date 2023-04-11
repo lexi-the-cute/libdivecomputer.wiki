@@ -20,7 +20,7 @@
    - Rx/Tx: `2456e1b9-26e2-8f83-e744-f34f01e9d703`
    - Rx/Tx Credits: `2456e1b9-26e2-8f83-e744-f34f01e9d704`
 
-## Nordic Semiconductor (Deepblu, Oceans)
+## Nordic Semiconductor (Deepblu, Oceans, Divesoft)
 
 <https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/libraries/bluetooth_services/services/nus.html>
 
@@ -78,3 +78,16 @@
  * Characteristics:
    - Rx/Tx: `f000ffe1-ab12-45ec-84c8-46483f4626e9`
 
+## Divesoft
+
+ * Service: `0000fcef-0000-1000-8000-00805f9b34fb`
+ * Characteristics:
+   - Rx: `6e400002-b5a3-f393-e0a9-e50e24dcca9e`
+   - Tx: `6e400003-b5a3-f393-e0a9-e50e24dcca9e`
+
+Some devices use a (transitional) variant with 16-bit characteristics:
+
+ * Service: `0000fcef-0000-1000-8000-00805f9b34fb`
+ * Characteristics:
+   - Rx: `00000002-0000-1000-8000-00805f9b34fb`
+   - Tx: `00000003-0000-1000-8000-00805f9b34fb`
