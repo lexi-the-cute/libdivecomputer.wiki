@@ -72,6 +72,13 @@
    - Rx: `6606ab42-89d5-4a00-a8ce-4eb5e1414ee0`
    - Tx: `a60b8e5c-b267-44d7-9764-837caf96489e`
 
+Some models (e.g. Aqualung i330R and Apeks DSX) use a different variant:
+
+ * Service: `ca7b0001-f785-4c38-b599-c7c5fbadb034`
+ * Characteristics:
+   - Rx: `ca7b0003-f785-4c38-b599-c7c5fbadb034`
+   - Tx: `ca7b0002-f785-4c38-b599-c7c5fbadb034`
+
 ## Deep Six
 
  * Service: `f000ffe0-ab12-45ec-84c8-46483f4626e9`
