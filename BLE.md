@@ -98,3 +98,13 @@ Some devices use a (transitional) variant with 16-bit characteristics:
  * Characteristics:
    - Rx: `00000002-0000-1000-8000-00805f9b34fb`
    - Tx: `00000003-0000-1000-8000-00805f9b34fb`
+
+## Cressi
+
+ * Service: `6e400001-b5a3-f393-e0a9-e50e24dc10b8`
+ * Characteristics:
+   - Rx: `6e400001-b5a3-f393-e0a9-e50e24dc10b8`
+   - Tx: `6e400002-b5a3-f393-e0a9-e50e24dc10b8`
+   - Serial/Model: `6e400003-b5a3-f393-e0a9-e50e24dc10b8` (5 bytes)
+   - Firmware: `6e400004-b5a3-f393-e0a9-e50e24dc10b8` (2 bytes)
+   - Unknown: `6e400005-b5a3-f393-e0a9-e50e24dc10b8` (2 bytes)
