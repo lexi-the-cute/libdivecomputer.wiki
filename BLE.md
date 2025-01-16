@@ -108,3 +108,10 @@ Some devices use a (transitional) variant with 16-bit characteristics:
    - Serial/Model: `6e400003-b5a3-f393-e0a9-e50e24dc10b8` (5 bytes)
    - Firmware: `6e400004-b5a3-f393-e0a9-e50e24dc10b8` (2 bytes)
    - Unknown: `6e400005-b5a3-f393-e0a9-e50e24dc10b8` (2 bytes)
+
+## Halcyon Symbios
+
+ * Service: `00000001-8c3b-4f2c-a59e-8c08224f3253`
+ * Characteristics:
+   - Rx: `00000101-8c3b-4f2c-a59e-8c08224f3253`
+   - Tx: `00000201-8c3b-4f2c-a59e-8c08224f3253`
