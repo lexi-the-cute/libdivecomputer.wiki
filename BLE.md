@@ -109,6 +109,8 @@ Some devices use a (transitional) variant with 16-bit characteristics:
    - Firmware: `6e400004-b5a3-f393-e0a9-e50e24dc10b8` (2 bytes)
    - Unknown: `6e400005-b5a3-f393-e0a9-e50e24dc10b8` (2 bytes)
 
+Cressi devices also have a Nordic UART service, which must be ignored!
+
 ## Halcyon Symbios
 
  * Service: `00000001-8c3b-4f2c-a59e-8c08224f3253`
